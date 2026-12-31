@@ -4,7 +4,7 @@ import { routing } from "@/i18n/routing";
 
 export const dynamic = "force-static";
 
-const baseUrl = "https://historical.parallax.kr";
+const baseUrl = "https://legal.parallax.kr";
 
 type ChangeFrequency = NonNullable<MetadataRoute.Sitemap[number]["changeFrequency"]>;
 

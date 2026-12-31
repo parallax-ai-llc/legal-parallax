@@ -36,11 +36,11 @@ export const metadata: Metadata = {
   creator: "Parallax AI",
   /** Naver Search Advisor site ownership. */
   verification: { other: { "naver-site-verification": "cd347088c2821f4e65b700988be837d512d8d915" } },
-  metadataBase: new URL("https://historical.parallax.kr"),
+  metadataBase: new URL("https://legal.parallax.kr"),
   openGraph: {
     title: "Legal Parallax",
     description: "Explore history, law, and global events from multiple perspectives",
-    url: "https://historical.parallax.kr",
+    url: "https://legal.parallax.kr",
     siteName: "Legal Parallax",
     type: "website",
     locale: "en_US",

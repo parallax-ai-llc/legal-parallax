@@ -216,5 +216,5 @@ Disallow: /_next/
 Disallow: /contribute
 Crawl-delay: 10
 
-Host: https://historical.parallax.kr
-Sitemap: https://historical.parallax.kr/sitemap.xml
+Host: https://legal.parallax.kr
+Sitemap: https://legal.parallax.kr/sitemap.xml

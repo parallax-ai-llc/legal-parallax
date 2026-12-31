@@ -8,6 +8,7 @@
 // Page requests pass the bot gate (bot-gate.js) first.
 
 import { botGateReason, botGateResponse } from "./bot-gate.js";
+import { assetRequest, correctSiteHost } from "./site-host.js";
 
 const LOCALES = ["en", "ko", "zh", "es", "fr", "de", "ja", "pt", "ar", "hi"];
 const DEFAULT_LOCALE = "en";
@@ -52,8 +53,9 @@ function contentTypeFor(pathname) {
 }
 
 async function fromAssets(env, request) {
-  const response = await env.ASSETS.fetch(request);
-  const type = contentTypeFor(new URL(request.url).pathname);
+  const { pathname } = new URL(request.url);
+  const response = await correctSiteHost(await env.ASSETS.fetch(assetRequest(request)), pathname);
+  const type = contentTypeFor(pathname);
   if (!type || !response.ok) return response;
   const res = new Response(response.body, response);
   res.headers.set("Content-Type", type);
